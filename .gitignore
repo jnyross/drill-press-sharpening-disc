@@ -1,0 +1,31 @@
+# OpenSCAD temporary files
+*.backup
+*.bak
+*~
+
+# STL exports (generated files)
+*.stl
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary build files
+*.tmp
+*.log
+
+# Keep openscad source files
+!openscad/*.scad
